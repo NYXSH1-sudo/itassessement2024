@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — NYX Tech</title>
+<meta name="description" content="Photos from inside NYX Tech — the workshop, the showroom, and events at our Kathmandu store.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="header-top">
+    <a class="logo" href="index.html">NYX <span>TECH</span></a>
+    <button type="button" class="cart-btn" aria-haspopup="true" aria-controls="cart-panel">🛒 Cart <span class="cart-count">0</span></button>
+  </div>
+  <nav class="primary-nav" aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-panel" id="cart-panel" aria-label="Shopping cart">
+  <div class="cart-head"><strong>Your Cart</strong><button type="button" id="cart-close" aria-label="Close cart">&times;</button></div>
+  <div class="cart-items" id="cart-items"><p class="cart-empty">Your cart is empty.</p></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cart-total-amount">NPR 0</span></div>
+    <button type="button" class="btn" id="cart-checkout" style="width:100%;">Checkout</button>
+  </div>
+</aside>
+
+<main id="main">
+  <div class="wrap" style="margin-top:36px;">
+
+    <section class="section">
+      <p class="eyebrow">Gallery</p>
+      <h1>A look inside the shop.</h1>
+      <p class="lede">Eight photos from the workshop, the showroom, and a few events we've hosted. Click any thumbnail to open the full-size photo in a new window.</p>
+    </section>
+
+    <div class="gallery-grid">
+
+      <a class="gallery-item" href="images/gallery/photo-01-large.jpg" target="_blank" rel="noopener">
+        <img src="images/gallery/photo-01-thumb.jpg" alt="Technician running a hardware test on a laptop before it goes on sale">
+        <span class="gallery-caption">01 — Testing bench</span>
+      </a>
+
+      <a class="gallery-item" href="images/gallery/photo-02-large.jpg" target="_blank" rel="noopener">
+        <img src="images/gallery/photo-02-thumb.jpg" alt="Custom gaming desktop being assembled">
+        <span class="gallery-caption">02 — Custom build in progress</span>
+      </a>
+
+      <a class="gallery-item" href="images/gallery/photo-03-large.jpg" target="_blank" rel="noopener">
+        <img src="images/gallery/photo-03-thumb.jpg" alt="Close-up of tidy cable management inside a finished PC build">
+        <span class="gallery-caption">03 — Cable management</span>
+      </a>
+
+      <a class="gallery-item" href="images/gallery/photo-04-large.jpg" target="_blank" rel="noopener">
+        <img src="images/gallery/photo-04-thumb.jpg" alt="Interior of the NYX Tech showroom">
+        <span class="gallery-caption">04 — Showroom</span>
+      </a>
+
+
+      <a class="gallery-item" href="images/gallery/photo-05-large.jpg" target="_blank" rel="noopener">
+        <img src="images/gallery/photo-05-thumb.jpg" alt="Customer's finished gaming battlestation setup">
+        <span class="gallery-caption">05 — Customer setup</span>
+      </a>
+
+    </div>
+
+    <p style="margin-top:24px;">Want to see the products themselves? Head to the <a href="shop.html">shop</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>NYX Tech</h4>
+      <address>
+        Putalisadak Road<br>
+        Kathmandu 44600, Nepal<br>
+        Phone: +977-9708561930<br>
+        Email: <a href="mailto:hello@nyxtech.store">hello@nyxtech.store</a>
+      </address>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <p><a href="shop.html">All Products</a><br><a href="gallery.html">Gallery</a></p>
+    </div>
+    <div>
+      <h4>Store Hours</h4>
+      <p>Sun – Fri: 10:00 – 19:00<br>Saturday: 11:00 – 16:00</p>
+    </div>
+  </div>
+  <p class="footer-strip">
+    Follow us:
+    <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a><span class="sep">|</span>
+    <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a><span class="sep">|</span>
+    <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+  </p>
+  <nav class="secondary-nav" aria-label="Secondary text navigation">
+    <a href="index.html">Home</a><span class="sep">|</span>
+    <a href="about.html">About</a><span class="sep">|</span>
+    <a href="shop.html">Shop</a><span class="sep">|</span>
+    <a href="gallery.html">Gallery</a><span class="sep">|</span>
+    <a href="contact.html">Contact</a><span class="sep">|</span>
+    <a href="sitemap.html">Site Map</a>
+  </nav>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
