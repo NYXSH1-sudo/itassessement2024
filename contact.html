@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — NYX Tech</title>
+<meta name="description" content="Contact NYX Tech in Kathmandu to ask about stock, custom builds, or place an order.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="header-top">
+    <a class="logo" href="index.html">NYX <span>TECH</span></a>
+    <button type="button" class="cart-btn" aria-haspopup="true" aria-controls="cart-panel">🛒 Cart <span class="cart-count">0</span></button>
+  </div>
+  <nav class="primary-nav" aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-panel" id="cart-panel" aria-label="Shopping cart">
+  <div class="cart-head"><strong>Your Cart</strong><button type="button" id="cart-close" aria-label="Close cart">&times;</button></div>
+  <div class="cart-items" id="cart-items"><p class="cart-empty">Your cart is empty.</p></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cart-total-amount">NPR 0</span></div>
+    <button type="button" class="btn" id="cart-checkout" style="width:100%;">Checkout</button>
+  </div>
+</aside>
+
+<main id="main">
+  <div class="wrap" style="margin-top:36px;">
+
+    <section class="section">
+      <p class="eyebrow">Contact</p>
+      <h1 style="color:var(--blue); text-align:center;">CONTACT US</h1>
+      <p class="lede" style="margin:0 auto 20px; text-align:center;">Have a question, or checking out from your cart? Fill in the form below and we'll reply within two business days.</p>
+    </section>
+
+    <div class="grid-2">
+      <div>
+        <div id="form-success" role="status"></div>
+        <p id="order-note" style="display:none; background:#EAF0FF; border:1px solid var(--blue); border-radius:5px; padding:10px 14px; font-size:.9rem; margin-bottom:14px;">
+          We've filled in your cart details below — feel free to edit before sending.
+        </p>
+
+        <form class="contact-form" id="contact-form" novalidate>
+
+          <div class="form-row" id="row-name">
+            <label for="cf-name"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg> Name</label>
+            <input type="text" id="cf-name" name="name" autocomplete="name">
+            <p class="error-msg">Please enter your name.</p>
+          </div>
+
+          <div class="form-row" id="row-email">
+            <label for="cf-email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> Email</label>
+            <input type="email" id="cf-email" name="email" autocomplete="email">
+            <p class="error-msg">Please enter a valid email address.</p>
+          </div>
+
+          <div class="form-row" id="row-phone">
+            <label for="cf-phone"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> Phone</label>
+            <input type="tel" id="cf-phone" name="phone" autocomplete="tel">
+            <p class="error-msg">Please enter a valid phone number (or leave blank).</p>
+          </div>
+
+          <div class="form-row" id="row-subject">
+            <label for="cf-subject"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg> Subject</label>
+            <input type="text" id="cf-subject" name="subject" placeholder="e.g. Stock enquiry, custom build, order">
+            <p class="error-msg">Please add a short subject.</p>
+          </div>
+
+          <div class="form-row" id="row-message">
+            <label for="cf-message"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Message</label>
+            <textarea id="cf-message" name="message" placeholder="Tell us what you're looking for..."></textarea>
+            <p class="error-msg">Please write at least a short sentence so we know how to help.</p>
+          </div>
+
+          <button class="btn" type="submit">[ Send Message ]</button>
+        </form>
+      </div>
+
+      <div>
+        <div class="card">
+          <h3>Visit or write</h3>
+          <address>
+            NYX Tech<br>
+            Putalisadak Road<br>
+            Kathmandu 44600, Nepal<br><br>
+            Phone: +977-9708561930<br>
+            Email: <a href="mailto:hello@nyxtech.store">hello@nyxtech.store</a>
+          </address>
+          <p>Showroom visits welcome during store hours — no appointment needed.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>NYX Tech</h4>
+      <address>
+        Putalisadak Road<br>
+        Kathmandu 44600, Nepal<br>
+        Phone: +977-9708561930<br>
+        Email: <a href="mailto:hello@nyxtech.store">hello@nyxtech.store</a>
+      </address>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <p><a href="shop.html">All Products</a><br><a href="gallery.html">Gallery</a></p>
+    </div>
+    <div>
+      <h4>Store Hours</h4>
+      <p>Sun – Fri: 10:00 – 19:00<br>Saturday: 11:00 – 16:00</p>
+    </div>
+  </div>
+  <p class="footer-strip">
+    Follow us:
+    <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a><span class="sep">|</span>
+    <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a><span class="sep">|</span>
+    <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+  </p>
+  <nav class="secondary-nav" aria-label="Secondary text navigation">
+    <a href="index.html">Home</a><span class="sep">|</span>
+    <a href="about.html">About</a><span class="sep">|</span>
+    <a href="shop.html">Shop</a><span class="sep">|</span>
+    <a href="gallery.html">Gallery</a><span class="sep">|</span>
+    <a href="contact.html">Contact</a><span class="sep">|</span>
+    <a href="sitemap.html">Site Map</a>
+  </nav>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

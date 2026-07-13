@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop All Products — NYX Tech</title>
+<meta name="description" content="Shop laptops, desktops, and gaming gear at NYX Tech, Kathmandu.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="header-top">
+    <a class="logo" href="index.html">NYX <span>TECH</span></a>
+    <button type="button" class="cart-btn" aria-haspopup="true" aria-controls="cart-panel">🛒 Cart <span class="cart-count">0</span></button>
+  </div>
+  <nav class="primary-nav" aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="shop.html" aria-current="page">Shop</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-panel" id="cart-panel" aria-label="Shopping cart">
+  <div class="cart-head"><strong>Your Cart</strong><button type="button" id="cart-close" aria-label="Close cart">&times;</button></div>
+  <div class="cart-items" id="cart-items"><p class="cart-empty">Your cart is empty.</p></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cart-total-amount">NPR 0</span></div>
+    <button type="button" class="btn" id="cart-checkout" style="width:100%;">Checkout</button>
+  </div>
+</aside>
+
+<main id="main">
+  <div class="wrap" style="margin-top:36px;">
+
+    <section class="section">
+      <p class="eyebrow">Shop</p>
+      <h1>All products in one place.</h1>
+      <p class="lede">Click a photo to see it larger, or add straight to your cart. Prices are in Nepali Rupees and include a 1-year warranty.</p>
+    </section>
+
+    <div class="shop-grid">
+
+      <div class="product-card">
+        <a class="thumb-link" href="images/products/product-01-large.jpg" target="_blank" rel="noopener">
+          <img src="images/products/product-01-thumb.jpg" alt="NYX Aero 14 Ultrabook">
+        </a>
+        <div class="pc-body">
+          <h3>MSI Raider 16 Max HX</h3>
+          <span class="product-price">NPR 545,000</span>
+          <button type="button" class="add-cart-btn" data-id="p01" data-name="MSI Raider 16 Max HX" data-price="545000">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <a class="thumb-link" href="images/products/product-02-large.jpg" target="_blank" rel="noopener">
+          <img src="images/products/product-02-thumb.jpg" alt="NYX Vortex 17 Gaming Laptop">
+        </a>
+        <div class="pc-body">
+          <h3>Lenovo Legion Pro 7i (Gen 10)</h3>
+          <span class="product-price">NPR 680,000</span>
+          <button type="button" class="add-cart-btn" data-id="p02" data-name="Lenovo Legion Pro 7i (Gen 10)" data-price="680000">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <a class="thumb-link" href="images/products/product-03-large.jpg" target="_blank" rel="noopener">
+          <img src="images/products/product-03-thumb.jpg" alt="NYX Forge Tower gaming desktop">
+        </a>
+        <div class="pc-body">
+          <h3>MSI Titan 18 HX</h3>
+          <span class="product-price">NPR 720,000</span>
+          <button type="button" class="add-cart-btn" data-id="p03" data-name="MSI Titan 18 HX" data-price="720000">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <a class="thumb-link" href="images/products/product-04-large.jpg" target="_blank" rel="noopener">
+          <img src="images/products/product-04-thumb.jpg" alt="NYX ViewPro 27 inch 165Hz monitor">
+        </a>
+        <div class="pc-body">
+          <h3>ASUS ROG Swift OLED PG27AQDP</h3>
+          <span class="product-price">NPR 92,000</span>
+          <button type="button" class="add-cart-btn" data-id="p04" data-name="ASUS ROG Swift OLED PG27AQDP" data-price="92000">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <a class="thumb-link" href="images/products/product-05-large.jpg" target="_blank" rel="noopener">
+          <img src="images/products/product-05-thumb.jpg" alt="NYX ClickClack mechanical keyboard">
+        </a>
+        <div class="pc-body">
+          <h3>Keychron Q3 Ultra 8K</h3>
+          <span class="product-price">NPR 35,000</span>
+          <button type="button" class="add-cart-btn" data-id="p05" data-name="Keychron Q3 Ultra 8K" data-price="35000">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <a class="thumb-link" href="images/products/product-06-large.jpg" target="_blank" rel="noopener">
+          <img src="images/products/product-06-thumb.jpg" alt="NYX Glide wireless gaming mouse">
+        </a>
+        <div class="pc-body">
+          <h3>Logitech G PRO X2 SUPERSTRIKE</h3>
+          <span class="product-price">NPR 24,000</span>
+          <button type="button" class="add-cart-btn" data-id="p06" data-name="Logitech G PRO X2 SUPERSTRIKE" data-price="24000">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <a class="thumb-link" href="images/products/product-07-large.jpg" target="_blank" rel="noopener">
+          <img src="images/products/product-07-thumb.jpg" alt="NYX Echo gaming headset">
+        </a>
+        <div class="pc-body">
+          <h3>Audeze Maxwell 2</h3>
+          <span class="product-price">NPR 42,000</span>
+          <button type="button" class="add-cart-btn" data-id="p07" data-name="Audeze Maxwell" data-price="42000">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <a class="thumb-link" href="images/products/product-08-large.jpg" target="_blank" rel="noopener">
+          <img src="images/products/product-08-thumb.jpg" alt="NYX Vault 1TB external SSD">
+        </a>
+        <div class="pc-body">
+          <h3>PlayStation 5</h3>
+          <span class="product-price">NPR 80,000</span>
+          <button type="button" class="add-cart-btn" data-id="p08" data-name="PlayStation 5" data-price="80000">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+
+    <p style="margin-top:22px;">Ready to check out, or have a question first? <a href="contact.html">Contact us</a> — the cart total carries over automatically.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>NYX Tech</h4>
+      <address>
+        Putalisadak Road<br>
+        Kathmandu 44600, Nepal<br>
+        Phone: +977-9708561930<br>
+        Email: <a href="mailto:hello@nyxtech.store">hello@nyxtech.store</a>
+      </address>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <p><a href="shop.html">All Products</a><br><a href="gallery.html">Gallery</a></p>
+    </div>
+    <div>
+      <h4>Store Hours</h4>
+      <p>Sun – Fri: 10:00 – 19:00<br>Saturday: 11:00 – 16:00</p>
+    </div>
+  </div>
+  <p class="footer-strip">
+    Follow us:
+    <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a><span class="sep">|</span>
+    <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a><span class="sep">|</span>
+    <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+  </p>
+  <nav class="secondary-nav" aria-label="Secondary text navigation">
+    <a href="index.html">Home</a><span class="sep">|</span>
+    <a href="about.html">About</a><span class="sep">|</span>
+    <a href="shop.html">Shop</a><span class="sep">|</span>
+    <a href="gallery.html">Gallery</a><span class="sep">|</span>
+    <a href="contact.html">Contact</a><span class="sep">|</span>
+    <a href="sitemap.html">Site Map</a>
+  </nav>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
