@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us — NYX Tech</title>
+<meta name="description" content="About NYX Tech, a computer and gaming gear shop in Kathmandu, Nepal.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="header-top">
+    <a class="logo" href="index.html">NYX <span>TECH</span></a>
+    <button type="button" class="cart-btn" aria-haspopup="true" aria-controls="cart-panel">🛒 Cart <span class="cart-count">0</span></button>
+  </div>
+  <nav class="primary-nav" aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-panel" id="cart-panel" aria-label="Shopping cart">
+  <div class="cart-head"><strong>Your Cart</strong><button type="button" id="cart-close" aria-label="Close cart">&times;</button></div>
+  <div class="cart-items" id="cart-items"><p class="cart-empty">Your cart is empty.</p></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cart-total-amount">NPR 0</span></div>
+    <button type="button" class="btn" id="cart-checkout" style="width:100%;">Checkout</button>
+  </div>
+</aside>
+
+<main id="main">
+  <div class="wrap" style="margin-top:36px;">
+
+    <section class="section">
+      <p class="eyebrow">About</p>
+      <h1>A small computer shop that tests everything before it sells it.</h1>
+      <p class="lede">NYX Tech is a computer shop in central Kathmandu, stocking laptops, desktops, and gaming gear that we've actually checked over ourselves.</p>
+    </section>
+
+    <div class="grid-2">
+      <div>
+        <img src="images/about/storefront.jpg" alt="NYX Tech storefront in Kathmandu" style="border-radius:6px; border:1px solid var(--border);">
+      </div>
+      <div>
+        <h2>What we do differently</h2>
+        <p>We also build custom desktops to order. Tell us your budget and what you use the machine for coursework, editing, or gaming and we'll put together a parts list before you commit to anything.</p>
+      </div>
+    </div>
+
+    <hr class="rule">
+
+    <section class="section">
+      <p>Head straight to the <a href="shop.html">shop</a>, or see photos from inside the store on the <a href="gallery.html">gallery page</a>.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>NYX Tech</h4>
+      <address>
+        Putalisadak Road<br>
+        Kathmandu 44600, Nepal<br>
+        Phone: +977-9708561930<br>
+        Email: <a href="mailto:hello@nyxtech.store">hello@nyxtech.store</a>
+      </address>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <p><a href="shop.html">All Products</a><br><a href="gallery.html">Gallery</a></p>
+    </div>
+    <div>
+      <h4>Store Hours</h4>
+      <p>Sun – Fri: 10:00 – 19:00<br>Saturday: 11:00 – 16:00</p>
+    </div>
+  </div>
+  <p class="footer-strip">
+    Follow us:
+    <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a><span class="sep">|</span>
+    <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a><span class="sep">|</span>
+    <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+  </p>
+  <nav class="secondary-nav" aria-label="Secondary text navigation">
+    <a href="index.html">Home</a><span class="sep">|</span>
+    <a href="about.html">About</a><span class="sep">|</span>
+    <a href="shop.html">Shop</a><span class="sep">|</span>
+    <a href="gallery.html">Gallery</a><span class="sep">|</span>
+    <a href="contact.html">Contact</a><span class="sep">|</span>
+    <a href="sitemap.html">Site Map</a>
+  </nav>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
